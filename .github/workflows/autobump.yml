@@ -63,7 +63,7 @@ jobs:
             echo "::group::${name} ${current} → ${latest}"
 
             # Skip if PR already exists for this version
-            if gh pr list --head "$branch" --state open --json number --jq '.[0].number' 2>/dev/null | grep -q .; then
+            if [[ -n "$(gh pr list --head "$branch" --state open --json number --jq '.[0].number' 2>/dev/null)" ]]; then
               echo "Open PR already exists for ${name} ${latest}, skipping"
               echo "::endgroup::"
               continue
