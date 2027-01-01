@@ -1,8 +1,8 @@
 class Havm < Formula
   desc "Zero-config Home Assistant OS VM runner for Apple Silicon"
   homepage "https://github.com/IngmarStein/havm"
-  url "https://github.com/IngmarStein/havm/releases/download/v1.1.7/havm.zip"
-  sha256 "70d6fe51779efd3afd67906666c135ad2ffd567405ef945c4c5df6034e45fe97"
+  url "https://github.com/IngmarStein/havm/releases/download/v1.1.8/havm.zip"
+  sha256 "917dcf283ab617da7a070774d9f2597cbd0f3701f3ef8e388daedc8d73605b66"
   license "MIT"
 
   depends_on arch: :arm64
